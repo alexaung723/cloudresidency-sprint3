@@ -1,0 +1,30 @@
+{
+  "name": "sprint3-cr-bad",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node backend_server.js",
+    "build": "webpack",
+    "dev": "nodemon ./backend_server.js localhost 3080"
+  },
+  "dependencies": {
+    "cookie-parser": "~1.4.4",
+    "debug": "~2.6.9",
+    "express": "~4.16.1",
+    "http-errors": "~1.6.3",
+    "jade": "~1.11.0",
+    "morgan": "~1.9.1",
+    "pg": "^8.7.3",
+    "pg-promise": "^10.11.1"
+  },
+  "devDependencies": {
+    "child_process": "^1.0.2",
+    "del": "^5.1.0",
+    "dotenv": "^16.0.1",
+    "fancy-log": "^2.0.0",
+    "fs": "^0.0.1-security",
+    "gulp": "^4.0.2",
+    "gulp-zip": "^5.1.0"
+  }
+}
